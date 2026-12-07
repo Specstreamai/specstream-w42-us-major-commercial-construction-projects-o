@@ -1,0 +1,51 @@
+permit_number,metro_label,state_name,type_label,work_label,status_label,value_display,issued_date,contractor_label,source_url
+1155159,Chevy Chase,,Commercial and Industrial,CONSTRUCT,Issued,$250K,[redacted],,https://data.montgomerycountymd.gov/resource/i26v-w6bd.json?permitno=1155159
+[redacted],San Francisco,California,Fire Protection and Alarm,otc alterations permit,Issued,$250K,[redacted],,https://data.sfgov.org/resource/i98e-djp9.json?permit_number=[redacted]
+26-15240-SERV,New Orleans,Louisiana,Electrical,Electrical Service / Circuit / Feeder,Issued,$123.4M,[redacted],,https://data.nola.gov/resource/rcm3-fn58.json?numstring=26-15240-SERV
+26-15239-SERV,New Orleans,Louisiana,Electrical,Electrical Service / Circuit / Feeder,Issued,$123.4M,[redacted],,https://data.nola.gov/resource/rcm3-fn58.json?numstring=26-15239-SERV
+26-15235-SERV,New Orleans,Louisiana,Electrical,Electrical Service / Circuit / Feeder,Issued,$123.4M,[redacted],,https://data.nola.gov/resource/rcm3-fn58.json?numstring=26-15235-SERV
+26-15241-SERV,New Orleans,Louisiana,Electrical,Electrical Service / Circuit / Feeder,Issued,$123.4M,[redacted],,https://data.nola.gov/resource/rcm3-fn58.json?numstring=26-15241-SERV
+26-15243-SERV,New Orleans,Louisiana,Electrical,Electrical Service / Circuit / Feeder,Issued,$123.4M,[redacted],,https://data.nola.gov/resource/rcm3-fn58.json?numstring=26-15243-SERV
+26-15245-SERV,New Orleans,Louisiana,Electrical,Electrical Service / Circuit / Feeder,Issued,$123.4M,[redacted],,https://data.nola.gov/resource/rcm3-fn58.json?numstring=26-15245-SERV
+26-15250-SERV,New Orleans,Louisiana,Electrical,Electrical Service / Circuit / Feeder,Issued,$123.4M,[redacted],,https://data.nola.gov/resource/rcm3-fn58.json?numstring=26-15250-SERV
+26-15253-SERV,New Orleans,Louisiana,Electrical,Electrical Service / Circuit / Feeder,Issued,$123.4M,[redacted],,https://data.nola.gov/resource/rcm3-fn58.json?numstring=26-15253-SERV
+26-15255-SERV,New Orleans,Louisiana,Electrical,Electrical Service / Circuit / Feeder,Issued,$123.4M,[redacted],,https://data.nola.gov/resource/rcm3-fn58.json?numstring=26-15255-SERV
+26-15256-SERV,New Orleans,Louisiana,Electrical,Electrical Service / Circuit / Feeder,Issued,$123.4M,[redacted],,https://data.nola.gov/resource/rcm3-fn58.json?numstring=26-15256-SERV
+26-15257-SERV,New Orleans,Louisiana,Electrical,Electrical Service / Circuit / Feeder,Issued,$123.4M,[redacted],,https://data.nola.gov/resource/rcm3-fn58.json?numstring=26-15257-SERV
+26-15258-SERV,New Orleans,Louisiana,Electrical,Electrical Service / Circuit / Feeder,Issued,$123.4M,[redacted],,https://data.nola.gov/resource/rcm3-fn58.json?numstring=26-15258-SERV
+26-15259-SERV,New Orleans,Louisiana,Electrical,Electrical Service / Circuit / Feeder,Issued,$123.4M,[redacted],,https://data.nola.gov/resource/rcm3-fn58.json?numstring=26-15259-SERV
+26-15260-SERV,New Orleans,Louisiana,Electrical,Electrical Service / Circuit / Feeder,Issued,$123.4M,[redacted],,https://data.nola.gov/resource/rcm3-fn58.json?numstring=26-15260-SERV
+26-15684-SERV,New Orleans,Louisiana,Electrical,Electrical Service / Circuit / Feeder,Issued,$123.4M,[redacted],Broadmoor LLC,https://data.nola.gov/resource/rcm3-fn58.json?numstring=26-15684-SERV
+26-15673-SERV,New Orleans,Louisiana,Electrical,Electrical Service / Circuit / Feeder,Issued,$123.4M,[redacted],Broadmoor LLC,https://data.nola.gov/resource/rcm3-fn58.json?numstring=26-15673-SERV
+26-15676-SERV,New Orleans,Louisiana,Electrical,Electrical Service / Circuit / Feeder,Issued,$123.4M,[redacted],Broadmoor LLC,https://data.nola.gov/resource/rcm3-fn58.json?numstring=26-15676-SERV
+26-15681-SERV,New Orleans,Louisiana,Electrical,Electrical Service / Circuit / Feeder,Issued,$123.4M,[redacted],Broadmoor LLC,https://data.nola.gov/resource/rcm3-fn58.json?numstring=26-15681-SERV
+26-15688-SERV,New Orleans,Louisiana,Electrical,Electrical Service / Circuit / Feeder,Issued,$123.4M,[redacted],Broadmoor LLC,https://data.nola.gov/resource/rcm3-fn58.json?numstring=26-15688-SERV
+26-15691-SERV,New Orleans,Louisiana,Electrical,Electrical Service / Circuit / Feeder,Issued,$123.4M,[redacted],Broadmoor LLC,https://data.nola.gov/resource/rcm3-fn58.json?numstring=26-15691-SERV
+26-15693-SERV,New Orleans,Louisiana,Electrical,Electrical Service / Circuit / Feeder,Issued,$123.4M,[redacted],Broadmoor LLC,https://data.nola.gov/resource/rcm3-fn58.json?numstring=26-15693-SERV
+26-15694-SERV,New Orleans,Louisiana,Electrical,Electrical Service / Circuit / Feeder,Issued,$123.4M,[redacted],Broadmoor LLC,https://data.nola.gov/resource/rcm3-fn58.json?numstring=26-15694-SERV
+26-15695-SERV,New Orleans,Louisiana,Electrical,Electrical Service / Circuit / Feeder,Issued,$123.4M,[redacted],Broadmoor LLC,https://data.nola.gov/resource/rcm3-fn58.json?numstring=26-15695-SERV
+26-15696-SERV,New Orleans,Louisiana,Electrical,Electrical Service / Circuit / Feeder,Issued,$123.4M,[redacted],,https://data.nola.gov/resource/rcm3-fn58.json?numstring=26-15696-SERV
+26-15697-SERV,New Orleans,Louisiana,Electrical,Electrical Service / Circuit / Feeder,Issued,$123.4M,[redacted],,https://data.nola.gov/resource/rcm3-fn58.json?numstring=26-15697-SERV
+26-15698-SERV,New Orleans,Louisiana,Electrical,Electrical Service / Circuit / Feeder,Issued,$123.4M,[redacted],,https://data.nola.gov/resource/rcm3-fn58.json?numstring=26-15698-SERV
+26-15701-SERV,New Orleans,Louisiana,Electrical,Electrical Service / Circuit / Feeder,Issued,$123.4M,[redacted],,https://data.nola.gov/resource/rcm3-fn58.json?numstring=26-15701-SERV
+26-15703-SERV,New Orleans,Louisiana,Electrical,Electrical Service / Circuit / Feeder,Issued,$123.4M,[redacted],,https://data.nola.gov/resource/rcm3-fn58.json?numstring=26-15703-SERV
+26-15705-SERV,New Orleans,Louisiana,Electrical,Electrical Service / Circuit / Feeder,Issued,$123.4M,[redacted],,https://data.nola.gov/resource/rcm3-fn58.json?numstring=26-15705-SERV
+M00231120-I1-ST,New York City,New York,General Construction,Structural,Issued,$41.1M,[redacted],WDF INC,https://data.cityofnewyork.us/resource/rbx6-tga4.json?work_permit=M00231120-I1-ST
+M01223041-I1-GC,New York City,New York,Commercial and Industrial,General Construction,Issued,$35.0M,[redacted],PRESS BUILDERS INC,https://data.cityofnewyork.us/resource/rbx6-tga4.json?work_permit=M01223041-I1-GC
+26-093,New Jersey,New Jersey,Residential Building,New,Permit,$31.7M,[redacted],,https://data.nj.gov/resource/w9se-dmra.json?pk=[redacted]
+B01168086-I1-GC,New York City,New York,General Construction,General Construction,Issued,$24.6M,[redacted],P & K CONTRACTING INC,https://data.cityofnewyork.us/resource/rbx6-tga4.json?work_permit=B01168086-I1-GC
+FALRC2614343,Columbus,Ohio,Fire Protection and Alarm,Fire Alarm,Issued,$22.5M,[redacted],,https://ca.columbus.gov/permits/urlrouting.ashx?type=1000&Module=Building&capID1=26CAP&capID2=00000&capID3=00F4C&AgencyCode=COLUMBUS
+[redacted],Village of South Chicago Heights,,General Construction,FIBEROPTICS THROUGHOUT THE VILLAGE,In Review,$15.0M,[redacted],,https://datacatalog.cookcountyil.gov/resource/6yjf-dfxs.json?row_id=[redacted]%2000:00:00.000
+WB-26-00111,New Jersey,New Jersey,General Construction,New,Permit,$13.8M,[redacted],,https://data.nj.gov/resource/w9se-dmra.json?pk=[redacted]
+COM-NEW-26-00044,Louisville,,Commercial and Industrial,Commercial New,Issued,$13.0M,[redacted],WEHR CONSTRUCTORS INC,https://services1.arcgis.com/79kfd2K6fskCAkyg/arcgis/rest/services/active_construction_permits/FeatureServer/0/query?where=PERMIT_NUMBER%3D'COM-NEW-26-00044'&outFields=*&f=html
+6878334-CN,Seattle,Washington,Mechanical and HVAC,New,Issued,$11.1M,[redacted],,https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=6878334-CN
+BLDNR-[redacted],Raleigh,,New Construction,New Building,Issued,$8.0M,[redacted],"J. D. Beam, Inc.",https://services.arcgis.com/v400IkDOw1ad7Yad/arcgis/rest/services/Building_Permits/FeatureServer/0/query?where=permitnum%3D'BLDNR-[redacted]'&outFields=*&f=html
+M00231097-I1-MS,New York City,New York,Mechanical and HVAC,Mechanical Systems,Issued,$7.6M,[redacted],WDF INC,https://data.cityofnewyork.us/resource/rbx6-tga4.json?work_permit=M00231097-I1-MS
+B00622157-I1-GC,New York City,New York,General Construction,General Construction,Issued,$7.5M,[redacted],ADAM B. CONTTRACTING INC,https://data.cityofnewyork.us/resource/rbx6-tga4.json?work_permit=B00622157-I1-GC
+26-00009+C,New Jersey,New Jersey,Renovation and Alteration,Alteration,Permit,$6.7M,[redacted],,https://data.nj.gov/resource/w9se-dmra.json?pk=[redacted]
+NEWC2546423,Columbus,Ohio,Commercial and Industrial,New Structure,Issued,$5.0M,[redacted],,https://ca.columbus.gov/permits/urlrouting.ashx?type=1000&Module=Building&capID1=25CAP&capID2=00000&capID3=01FHI&AgencyCode=COLUMBUS
+101078802,Chicago,Illinois,Tenant Improvement,"PERMIT, RENOVATION/ALTERATION",Issued,$5.0M,[redacted],,https://data.cityofchicago.org/resource/ydr8-5enu.json?permit_=101078802
+B200470269,Chicago,Illinois,Renovation and Alteration,Masonry Work,Issued,$4.7M,[redacted],EDGEWATER BEACH APARTMENTS ASSOCIATION,https://data.cityofchicago.org/resource/ydr8-5enu.json?permit_=B200470269
+M00231105-I1-PL,New York City,New York,Plumbing,Plumbing,Signed off,$4.4M,[redacted],WDF INC,https://data.cityofnewyork.us/resource/rbx6-tga4.json?work_permit=M00231105-I1-PL
+101082463,Chicago,Illinois,Tenant Improvement,"PERMIT, RENOVATION/ALTERATION",Completed,$4.3M,[redacted],,https://data.cityofchicago.org/resource/ydr8-5enu.json?permit_=101082463
+M01134824-I1-GC,New York City,New York,Fire Protection and Alarm,General Construction,Issued,$3.3M,[redacted],SCIAME HOMES NY LLC,https://data.cityofnewyork.us/resource/rbx6-tga4.json?work_permit=M01134824-I1-GC
